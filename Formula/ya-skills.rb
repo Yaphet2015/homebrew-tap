@@ -1,8 +1,8 @@
 class YaSkills < Formula
   desc "Personal skill repository and yk CLI"
   homepage "https://github.com/Yaphet2015/ya-skills"
-  url "https://github.com/Yaphet2015/ya-skills/releases/download/v2.9.1/ya-skills-v2.9.1-macos-arm64.tar.gz"
-  sha256 "1c79825ebf38b20a4ff4b2dcd0cf3db4e6bc4795b5f98e965c19e2418270e1b3"
+  url "https://github.com/Yaphet2015/ya-skills/releases/download/v2.10.0/ya-skills-v2.10.0-macos-arm64.tar.gz"
+  sha256 "3014cd930fb96f2ac6ff8238300529a7b82291cbcf4deacad78110f89f70b327"
   license :cannot_represent
 
   depends_on arch: :arm64
@@ -15,7 +15,7 @@ class YaSkills < Formula
   end
 
   test do
-    assert_match "2.9.1", shell_output("#{bin}/yk --version")
+    assert_match "2.10.0", shell_output("#{bin}/yk --version")
     assert_match "pbench", shell_output("#{bin}/yk list")
     assert_match "computer-use", shell_output("#{bin}/yk list")
   end
